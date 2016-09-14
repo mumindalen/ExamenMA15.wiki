@@ -14,8 +14,8 @@ Vilken plattform?
 Android
 
 Manual
-1. Skapa ett konto med hjälp av E-post + Lösenord
-2. Logga in på ditt konto
-3. Skapa listor och lägg till saker i listorna
-4. Klart
+1. 1. Skapa ett konto med hjälp av E-post + Lösenord
+1. 2. Logga in på ditt konto
+1. 3. Skapa listor och lägg till saker i listorna
+1. 4. Klart
 
