@@ -1,21 +1,19 @@
-1. Rapporten:
-
 TodoApp Jaakko Koistinen
 
-Beskrivning
+**Beskrivning**
 Vad gör appen?
 
 En Att-Göra lista med funktion för att kunna få en påminnelse ifall utgångsdatumet håller på att passeras.
 (påminnelse funktionen finns inte i min app)
 
 
-Teknisk specifikation
+**Teknisk specifikation**
 
 Vilken plattform?
 
 Android
 
-Manual
+**Manual**
 
 1. Skapa ett konto med hjälp av E-post + Lösenord
 1. Logga in på ditt konto
