@@ -12,6 +12,8 @@ Vilken plattform?
 
 Android + Android Firebase
 
+LoginActivity -> MainActivity -> ToDoListActivity
+
 **Manual**
 
 1. Skapa ett konto med hjälp av E-post + Lösenord
