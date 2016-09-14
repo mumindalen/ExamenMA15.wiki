@@ -10,7 +10,9 @@ En Att-Göra lista med funktion för att kunna få en påminnelse ifall utgångs
 
 
 Teknisk specifikation
+
 Vilken plattform?
+
 Android
 
 Manual
