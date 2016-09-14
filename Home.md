@@ -1,4 +1,4 @@
-Rapporten:
+1. Rapporten:
 
 TodoApp Jaakko Koistinen
 
